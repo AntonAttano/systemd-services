@@ -9,8 +9,9 @@ User=nginx
 Group=nginx
 SupplementaryGroups=acme
 RuntimeDirectory=nginx
-LogsDirectory=nginx
+StateDirectory=nginx
 CacheDirectory=nginx
+LogsDirectory=nginx
 ConfigurationDirectory=nginx
 
 ExecStart=/usr/sbin/nginx -c /etc/nginx/nginx.conf
